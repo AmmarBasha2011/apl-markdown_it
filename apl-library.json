@@ -1,0 +1,20 @@
+{
+  "name": "markdown_it",
+  "package": "markdown-it-py",
+  "version": "1.0.0",
+  "title": "مكتبة markdown_it — محلل ماركداون للغة APL",
+  "description": "محلل ماركداون. كلمات عربية للغة APL تلف حزمة markdown_it.",
+  "entry": "markdown_it_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "markdown-it-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "markdown_it"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-markdown_it"
+}
