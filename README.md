@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة markdown_it للغة APL
 
 محلل ماركداون. كلمات عربية للغة APL تلف حزمة Python الحقيقية `markdown_it`.
